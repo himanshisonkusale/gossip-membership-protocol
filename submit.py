@@ -155,7 +155,10 @@ def submitSolution(email_address,password, submissions):
   req = Request(url)
   req.add_header('Content-Type', 'application/json')
   req.add_header('Cache-Control', 'no-cache')
+  try:
   response = urlopen(req, data)
+except HTTPError as e:
+  raise Exception('Invalid API response: ' + str(e))
   return
 
 ## This collects the source code (just for logging purposes) 
