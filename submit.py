@@ -156,6 +156,7 @@ def submitSolution(email_address,password, submissions):
   req.add_header('Content-Type', 'application/json')
   req.add_header('Cache-Control', 'no-cache')
   response = urlopen(req, data)
+response.raise_for_status()
   return
 
 ## This collects the source code (just for logging purposes) 
