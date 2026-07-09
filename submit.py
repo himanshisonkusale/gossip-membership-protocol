@@ -122,7 +122,7 @@ def partPrompt():
   for part in partFriendlyNames:
     counter += 1
     print(str(counter) + ') ' + partFriendlyNames[counter - 1])
-  partIdx = int(raw_input('Please enter which part you want to submit (1-' + str(counter) + '): ')) - 1
+  partIdx = int(input('Please enter which part you want to submit (1-' + str(counter) + '): ')) - 1
   return (partIdx, partIds[partIdx])
 
 
