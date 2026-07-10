@@ -86,7 +86,7 @@ def submit():
   print('==\n== [sandbox] Submitting Solutions \n==')
   
   (login, password) = loginPrompt()
-  if not login:
+  if login is not None:
     print('!! Submission Cancelled')
     return
 
